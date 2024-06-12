@@ -1,8 +1,8 @@
 ## [🏠 Home](https://github.com/Shannafdnd/proof-of-concept/wiki)
 ## ➰ Iteratie 1 (3-9 juni)
-* [🤔 Analyseren](https://github.com/Shannafdnd/proof-of-concept/wiki/analyseren)
-* [✍ Ontwerpen](https://github.com/Shannafdnd/proof-of-concept/wiki/ontwerpen)
-* [🛠️ Bouwen](https://github.com/Shannafdnd/proof-of-concept/wiki/bouwen)
+* [🤔 Analyseren](https://github.com/Shannafdnd/proof-of-concept/wiki/Analyseren)
+* [✍ Ontwerpen](https://github.com/Shannafdnd/proof-of-concept/wiki/Ontwerpen)
+* [🛠️ Bouwen](https://github.com/Shannafdnd/proof-of-concept/wiki/Bouwen)
 ## ➰ Iteratie 2 (10-16 juni)
 * [🛠️ Bouwen]
 * [✍ Ontwerpen]
