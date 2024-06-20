@@ -8,5 +8,5 @@
 * [🛠️ Bouwen](https://github.com/Shannafdnd/proof-of-concept/wiki/3.-Bouwen#iteratie-2)
 * [📊 Testen](https://github.com/Shannafdnd/proof-of-concept/wiki/5.-Testen)
 ## ➰ Iteratie 3 (17-20 juni)
-* [🛠️ Bouwen]
+* [🛠️ Bouwen](https://github.com/Shannafdnd/proof-of-concept/wiki/3.-Bouwen#iteratie-3)
 * [⚙️ Integreren](https://github.com/Shannafdnd/proof-of-concept/wiki/4.-Intergreren)
