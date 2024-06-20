@@ -9,4 +9,4 @@
 * [📊 Testen](https://github.com/Shannafdnd/proof-of-concept/wiki/5.-Testen)
 ## ➰ Iteratie 3 (17-20 juni)
 * [🛠️ Bouwen]
-* [⚙️ Integreren]
+* [⚙️ Integreren](https://github.com/Shannafdnd/proof-of-concept/wiki/4.-Intergreren)
